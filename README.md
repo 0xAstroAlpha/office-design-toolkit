@@ -9,6 +9,8 @@ A production-ready Office skill system for AI agents to create **high-quality DO
 
 This repository packages the Office workflow and design references used to produce professional client-facing documents consistently.
 
+[Try it online](https://socialistic.ai/office-design-toolkit-d2864a?utm_source=github_readme&utm_campaign=koc_skill_creator&utm_content=hyperlink)
+
 ---
 
 ## Why this project exists
@@ -125,4 +127,3 @@ MIT (or your preferred license; update as needed).
 Created with product direction and quality standards by:
 
 **Lê Huy Đức Anh — Founder, Vidtory.ai**
-
